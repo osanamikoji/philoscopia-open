@@ -2,7 +2,7 @@
 
 # Citations
 
-### [Aristote](../philosophers/aristotle.md)
+## [Aristote](../philosophers/aristotle.md)
 
 - « Cette science est la seule de toutes qui soit libre, car seule elle est à elle-même sa propre fin. » — Métaphysique, A, 2 (982b)
 - « Dire de ce qui est qu'il n'est pas, ou de ce qui n'est pas qu'il est, c'est le faux ; dire de ce qui est qu'il est, et de ce qui n'est pas qu'il n'est pas, c'est le vrai. » — Métaphysique, Γ (IV), 7 (1011b)
@@ -17,7 +17,7 @@
 - « Le bien de l'homme est une activité de l'âme en accord avec la vertu, et s'il y a plusieurs vertus, en accord avec la meilleure et la plus parfaite. » — Éthique à Nicomaque, I, 7 (1098a)
 - « Tous les hommes désirent naturellement savoir. » — Métaphysique, A, 1, 980a
 
-### [Bacon](../philosophers/bacon.md)
+## [Bacon](../philosophers/bacon.md)
 
 - « Le savoir humain et la puissance humaine coïncident, car ignorer la cause, c'est manquer l'effet. » — Novum Organum, I, §3
 - « Notre seul espoir réside dans une véritable induction. » — Novum Organum, I, §14
@@ -25,13 +25,13 @@
 - « Quatre espèces d'idoles assiègent les esprits humains. » — Novum Organum, I, §39
 - « Un peu de philosophie incline l'esprit à l'athéisme, mais la profondeur en philosophie ramène les esprits à la religion. » — Essais, « De l'athéisme »
 
-### [Beauvoir](../philosophers/beauvoir.md)
+## [Beauvoir](../philosophers/beauvoir.md)
 
 - « Il n'y a de liberté qu'engagée, et qui se veut en voulant le dévoilement de l'être à travers un monde. » — Pour une morale de l'ambiguïté
 - « Il n'y a pas de mort naturelle. » — Une mort très douce
 - « On ne naît pas femme : on le devient. Aucun destin biologique, psychique, économique ne définit la figure que revêt au sein de la société la femelle humaine. » — Le Deuxième Sexe, t. II
 
-### [Bentham](../philosophers/bentham.md)
+## [Bentham](../philosophers/bentham.md)
 
 - « À quantité de plaisir égale, le pushpin vaut bien la poésie. » — The Rationale of Reward
 - « L'intérêt de la communauté, qu'est-ce donc ? La somme des intérêts des divers membres qui la composent. » — Introduction aux principes de la morale et de la législation, ch. I, §4
@@ -41,33 +41,33 @@
 - « Par principe d'utilité on entend ce principe qui approuve ou désapprouve toute action selon la tendance qu'elle semble avoir à augmenter ou à diminuer le bonheur de la partie dont l'intérêt est en jeu. » — Introduction aux principes de la morale et de la législation, ch. I, §2
 - « Toute peine est en elle-même un mal. Selon le principe d'utilité, si elle doit être admise, ce n'est que dans la mesure où elle promet d'écarter quelque mal plus grand. » — Introduction aux principes de la morale et de la législation, ch. XIII, §2
 
-### [Camus](../philosophers/camus.md)
+## [Camus](../philosophers/camus.md)
 
 - « Il faut imaginer Sisyphe heureux. » — Le Mythe de Sisyphe (1942)
 - « Il s'agit de mourir irréconcilié et non pas de plein gré. » — Le Mythe de Sisyphe, « La liberté absurde »
 - « Je me révolte, donc nous sommes. » — L'Homme révolté (1951)
 - « Je ne sais pas si ce monde a un sens qui le dépasse. Mais je sais que je ne connais pas ce sens et qu'il m'est impossible pour le moment de le connaître. » — Le Mythe de Sisyphe
 
-### Chāndogya Upaniṣad
+## Chāndogya Upaniṣad
 
 - « Tu es cela. » — Chāndogya Upaniṣad, VI, 8, 7 (tat tvam asi)
 
-### [Charles Sanders Peirce](../philosophers/peirce.md)
+## [Charles Sanders Peirce](../philosophers/peirce.md)
 
 - « Considère quels effets, qui pourraient avoir une portée pratique concevable, nous concevons qu'a l'objet de notre conception. Alors notre conception de ces effets est le tout de notre conception de l'objet. » — Comment rendre nos idées claires (1878)
 - « L'opinion destinée à recevoir à la fin l'accord de tous ceux qui enquêtent, voilà ce que nous entendons par le vrai, et l'objet représenté dans cette opinion est le réel. » — Comment rendre nos idées claires (1878)
 - « Le mot ou le signe que l'homme emploie est l'homme lui-même. » — Quelques conséquences de quatre incapacités (1868)
 - « Le raisonnement ne devrait pas former une chaîne, plus faible que son maillon le plus faible, mais un câble dont les fibres, si ténues soient-elles, sont nombreuses et intimement liées. » — Quelques conséquences de quatre incapacités (1868)
 
-### Cléanthe
+## Cléanthe
 
 - « Conduis-moi, Zeus, et toi aussi, Destinée, où que vous m'ayez assigné : je vous suivrai sans faillir. Et si je refuse, devenu mauvais, je n'en suivrai pas moins. » — Cléanthe, cité par Sénèque, Lettres à Lucilius, 107
 
-### [Condorcet](../philosophers/condorcet.md)
+## [Condorcet](../philosophers/condorcet.md)
 
 - « La perfectibilité de l'homme est réellement indéfinie ; et le progrès de cette perfectibilité n'a d'autre terme que la durée du globe où la nature nous a jetés. » — Esquisse d'un tableau historique des progrès de l'esprit humain (1795)
 
-### [Confucius](../philosophers/confucius.md)
+## [Confucius](../philosophers/confucius.md)
 
 - « À soixante-dix ans, je suivais les désirs de mon cœur sans jamais franchir la règle. » — Entretiens, II.4
 - « Apprendre sans réfléchir est vain ; réfléchir sans apprendre est dangereux. » — Entretiens, II, 15
@@ -85,11 +85,11 @@
 - « Si les noms ne sont pas corrects, le langage n'est pas conforme à la vérité des choses ; alors les affaires ne peuvent réussir. » — Entretiens, XIII, 3
 - « Un homme sans humanité, qu'a-t-il à faire des rites ? Un homme sans humanité, qu'a-t-il à faire de la musique ? » — Entretiens, III, 3
 
-### [Dennett](../philosophers/dennett.md)
+## [Dennett](../philosophers/dennett.md)
 
 - « La conscience humaine est à peu près le dernier mystère qui subsiste. » — La conscience expliquée (1991), chap. 1, première phrase
 
-### [Descartes](../philosophers/descartes.md)
+## [Descartes](../philosophers/descartes.md)
 
 - « Au lieu de cette philosophie spéculative qu'on enseigne dans les écoles, on en peut trouver une pratique […] et ainsi nous rendre comme maîtres et possesseurs de la nature. » — Discours de la méthode, VI
 - « J'avais toujours un extrême désir d'apprendre à distinguer le vrai d'avec le faux, pour voir clair en mes actions, et marcher avec assurance en cette vie. » — Discours de la méthode, I
@@ -97,18 +97,18 @@
 - « La générosité, qui est comme la clef de toutes les autres vertus. » — Les passions de l'âme, art. 161
 - « Tâcher toujours plutôt à me vaincre que la fortune, et à changer mes désirs que l'ordre du monde. » — Discours de la méthode, III
 
-### [Diogène de Sinope](../philosophers/diogenes.md)
+## [Diogène de Sinope](../philosophers/diogenes.md)
 
 - « Ayant allumé une lanterne en plein jour, il disait : « Je cherche un homme. » » — Diogène Laërce, Vies, VI, 41
 - « Comme on argumentait qu'il n'y a pas de mouvement, il se leva et se mit à marcher. » — Diogène Laërce, Vies, VI, 39
 - « « Demande-moi ce que tu voudras. » « Ôte-toi de mon soleil. » » — Diogène Laërce, Vies, VI, 38
 - « On lui demandait d'où il était : « Citoyen du monde », répondit-il. » — Diogène Laërce, Vies, VI, 63
 
-### Entretiens
+## Entretiens
 
 - « Je ne suis pas de ceux qui sont nés avec le savoir ; j'aime les anciens et je m'empresse de les y chercher. » — Entretiens, VII.20
 
-### [Épictète](../philosophers/epictetus.md)
+## [Épictète](../philosophers/epictetus.md)
 
 - « Ce ne sont pas les choses qui troublent les hommes, mais les jugements qu'ils portent sur les choses. » — Manuel, §5
 - « Ce sont les circonstances difficiles qui montrent les hommes. » — Entretiens, I, 24
@@ -117,7 +117,7 @@
 - « Ne dis jamais que tu es philosophe : sois-le. » — Manuel, §46
 - « Parmi les choses qui existent, les unes dépendent de nous, les autres ne dépendent pas de nous. » — Manuel, §1
 
-### [Épicure](../philosophers/epicurus.md)
+## [Épicure](../philosophers/epicurus.md)
 
 - « De tout ce que la sagesse procure pour le bonheur de la vie entière, de bien loin le plus grand est l'acquisition de l'amitié. » — Maximes capitales, XXVII
 - « L'être bienheureux et incorruptible n'a pas de soucis lui-même et n'en cause pas à autrui ; il n'est donc accessible ni à la colère ni à la faveur. » — Maximes capitales, I
@@ -130,11 +130,11 @@
 - « Vaine est la parole du philosophe qui ne soigne aucune souffrance humaine. » — fragment 221 Usener (Porphyre, Lettre à Marcella, 31)
 - « Vis caché. » — Fragment 551 Usener (lathe biôsas)
 
-### [George Berkeley](../philosophers/berkeley.md)
+## [George Berkeley](../philosophers/berkeley.md)
 
 - « Leur être est d'être perçus ; il n'est pas possible qu'ils aient une existence hors des esprits qui les perçoivent. » — Principes de la connaissance humaine, §3
 
-### [Hegel](../philosophers/hegel.md)
+## [Hegel](../philosophers/hegel.md)
 
 - « Le beau est l'apparaître sensible de l'Idée. » — Leçons d'esthétique, Introduction
 - « L'histoire du monde est le progrès dans la conscience de la liberté. » — Leçons sur la philosophie de l'histoire, Introduction
@@ -144,17 +144,17 @@
 - « Moi qui est nous, et nous qui est moi. » — Phénoménologie de l'esprit, ch. IV (l'autoconscience)
 - « Tout dépend de ceci : saisir et exprimer le vrai non comme substance, mais tout autant comme sujet. » — Phénoménologie de l'esprit, Préface
 
-### [Heidegger](../philosophers/heidegger.md)
+## [Heidegger](../philosophers/heidegger.md)
 
 - « L'homme n'est pas le maître de l'étant. L'homme est le berger de l'être. » — Lettre sur l'humanisme (1946)
 - « La science ne pense pas. » — Qu'appelle-t-on penser ?, cours 1951-1952
 
-### Homère
+## Homère
 
 - « Endure, mon cœur : tu as déjà supporté pire. » — Odyssée, XX, 18
 - « Il vit les cités de bien des hommes et connut leur esprit. » — Odyssée, I, 3
 
-### [Hume](../philosophers/hume.md)
+## [Hume](../philosophers/hume.md)
 
 - « Après une répétition de cas semblables, l'esprit est porté par l'habitude, dès l'apparition d'un événement, à en attendre le compagnon ordinaire... C'est donc le sentiment ou l'impression d'où nous tirons l'idée de pouvoir ou de connexion nécessaire. » — Enquête sur l'entendement humain, sect. VII
 - « La beauté n'est pas une qualité des choses mêmes : elle existe seulement dans l'esprit qui les contemple, et chaque esprit perçoit une beauté différente. » — Essais, « De la norme du goût »
@@ -164,24 +164,24 @@
 - « Toutes nos idées ne sont que des copies de nos impressions, ou, en d'autres termes, il nous est impossible de penser quoi que ce soit que nous n'ayons pas auparavant senti. » — Enquête sur l'entendement humain, sect. II
 - « Un homme sage proportionne donc sa croyance à l'évidence. » — Enquête sur l'entendement humain, sect. X
 
-### [Husserl](../philosophers/husserl.md)
+## [Husserl](../philosophers/husserl.md)
 
 - « Le vêtement d'idées des sciences mathématiques fait prendre pour l'être vrai ce qui n'est qu'une méthode. » — La Crise des sciences européennes, §9
 - « Nous voulons revenir aux choses mêmes. » — Recherches logiques, II
 
-### James
+## James
 
 - « Le vrai, pour le dire très brièvement, n'est que ce qui nous réussit dans l'ordre de la pensée. » — Le Pragmatisme, leçon VI
 
-### [Jonas](../philosophers/jonas.md)
+## [Jonas](../philosophers/jonas.md)
 
 - « Agis de façon que les effets de ton action soient compatibles avec la permanence d'une vie authentiquement humaine sur terre. » — Le Principe responsabilité, ch. I
 
-### Kalama Sutta
+## Kalama Sutta
 
 - « Ne vous fiez pas à l'ouï-dire ni à la tradition, mais quand vous savez par vous-mêmes : ceci est salutaire, alors adoptez-le. » — Kalama Sutta
 
-### [Kant](../philosophers/kant.md)
+## [Kant](../philosophers/kant.md)
 
 - « Agis uniquement d'après la maxime grâce à laquelle tu peux vouloir en même temps qu'elle devienne une loi universelle. » — Fondements de la métaphysique des mœurs, section II
 - « Des pensées sans contenu sont vides, des intuitions sans concepts sont aveugles. » — Critique de la raison pure, A51/B75
@@ -193,7 +193,7 @@
 - « Raisonnez tant que vous voudrez et sur tout ce que vous voudrez, mais obéissez ! » — Réponse à la question : Qu'est-ce que les Lumières ?
 - « Sapere aude ! Aie le courage de te servir de ton propre entendement : telle est la devise des Lumières. » — Réponse à la question : Qu'est-ce que les Lumières ?
 
-### [Laozi](../philosophers/laozi.md)
+## [Laozi](../philosophers/laozi.md)
 
 - « Gouverner un grand royaume, c'est comme faire frire un petit poisson. » — Dao De Jing, ch. 60
 - « L'homme prend modèle sur la terre, la terre sur le ciel, le ciel sur le Dao, et le Dao sur lui-même. » — Dao De Jing, ch. 25
@@ -203,7 +203,7 @@
 - « Plus il y a de lois et d'édits, plus se multiplient les voleurs et les brigands. » — Dao De Jing, ch. 57
 - « Rien au monde n'est plus souple et plus faible que l'eau ; pourtant, pour attaquer ce qui est dur et fort, rien ne la surpasse. » — Dao De Jing, ch. 78
 
-### [Le Bouddha](../philosophers/buddha.md)
+## [Le Bouddha](../philosophers/buddha.md)
 
 - « Ces deux extrêmes, moines, ne doivent pas être suivis par celui qui a quitté la vie de famille : la poursuite des plaisirs des sens, et la poursuite de la mortification. » — Dhammacakkappavattana Sutta (Saṃyutta Nikāya 56.11)
 - « Comme une mère protège son unique enfant au péril de sa propre vie, qu'on cultive un cœur sans limites envers tous les êtres. » — Karaṇīya Mettā Sutta (Sutta Nipāta 1.8)
@@ -212,7 +212,7 @@
 - « Tout ce que nous sommes résulte de nos pensées : c'est fondé sur nos pensées, c'est fait de nos pensées. » — Dhammapada, I, 1
 - « Voici la noble vérité sur l'origine de la souffrance : c'est cette soif qui produit le renouvellement de l'existence. » — Dhammacakkappavattana Sutta (Saṃyutta Nikāya 56.11)
 
-### [Leibniz](../philosophers/leibniz.md)
+## [Leibniz](../philosophers/leibniz.md)
 
 - « Dans toute proposition affirmative véritable, le prédicat est contenu dans le sujet : praedicatum inest subjecto. » — Discours de métaphysique, §8 ; Generales inquisitiones
 - « Il s'ensuit de la suprême perfection de Dieu qu'en produisant l'univers il a choisi le meilleur plan possible. » — Monadologie, §55 ; Théodicée
@@ -222,7 +222,7 @@
 - « Rien n'est dans l'entendement qui n'ait d'abord été dans les sens, sinon l'entendement lui-même. » — Nouveaux essais sur l'entendement humain, II, 1
 - « Supposant qu'il y eût une machine dont la structure fît penser... on n'y trouverait que des pièces qui se poussent les unes les autres, et jamais de quoi expliquer une perception. » — Monadologie, §17
 
-### [Locke](../philosophers/locke.md)
+## [Locke](../philosophers/locke.md)
 
 - « Des hommes que nous rencontrons, neuf sur dix sont ce qu'ils sont, bons ou mauvais, utiles ou non, par leur éducation. » — Quelques pensées sur l'éducation, §1
 - « Étant tous égaux et indépendants, nul ne doit nuire à un autre dans sa vie, sa santé, sa liberté ou ses biens. » — Second traité du gouvernement, §6
@@ -231,7 +231,7 @@
 - « Le travail de son corps et l'ouvrage de ses mains sont proprement à lui : ce qu'il a tiré de l'état où la nature l'avait laissé, il y a joint son travail, et y a ajouté quelque chose qui est à lui. » — Traités du gouvernement civil, II, ch. 5, §27
 - « Supposons donc que l'esprit soit, comme on dit, un papier blanc, vide de tout caractère, sans aucune idée : comment vient-il à en être pourvu ? ... À cela je réponds d'un seul mot : par l'expérience. » — Essai sur l'entendement humain, II, ch. 1, §2
 
-### [Lucrèce](../philosophers/lucretius.md)
+## [Lucrèce](../philosophers/lucretius.md)
 
 - « D'où vient cette volonté arrachée aux destins, par quoi nous allons où chacun se porte ? La déclinaison rompt les lois du destin. » — De la nature des choses, II, 251-260
 - « La mort n'est donc rien pour nous et ne nous touche en rien, puisque la nature de l'âme est tenue pour mortelle. » — De la nature des choses, III, 830-831
@@ -240,14 +240,14 @@
 - « Rien ne se crée jamais de rien par une volonté divine. » — De la nature des choses, I, 150
 - « Tant la religion put conseiller de crimes. » — De la nature des choses, I, 101
 
-### [Machiavel](../philosophers/machiavelli.md)
+## [Machiavel](../philosophers/machiavelli.md)
 
 - « Chacun voit ce que tu parais, mais peu sentent ce que tu es. » — Le Prince, chap. XVIII
 - « Il faut donc être renard pour connaître les pièges, et lion pour effrayer les loups. » — Le Prince, chap. XVIII
 - « Il m'a paru plus convenable de suivre la vérité effective de la chose que sa représentation imaginaire. Beaucoup ont imaginé des républiques et des principautés qu'on n'a jamais vues ni connues comme existant en réalité. » — Le Prince, chap. XV
 - « Je juge qu'il peut être vrai que la fortune soit l'arbitre de la moitié de nos actions, mais qu'elle nous en laisse gouverner l'autre moitié, ou presque. » — Le Prince, chap. XXV
 
-### [Marc Aurèle](../philosophers/marcus-aurelius.md)
+## [Marc Aurèle](../philosophers/marcus-aurelius.md)
 
 - « Ce que je suis, ce n'est qu'un peu de chair, un peu de souffle, et le principe directeur. » — Pensées pour moi-même, II, 2
 - « Ce qui fait obstacle à l'action sert l'action, et ce qui barre la route devient la route. » — Pensées pour moi-même, V, 20
@@ -260,7 +260,7 @@
 - « Quitte la vie comme l'olive mûre qui tombe, bénissant la nature qui l'a produite et reconnaissante envers l'arbre qui l'a portée. » — Pensées pour moi-même, IV, 48
 - « Tout ce qui s'accorde avec toi, ô Univers, s'accorde avec moi : rien de ce qui vient à temps pour toi n'est pour moi trop tôt ni trop tard. » — Pensées pour moi-même, IV, 23
 
-### [Marx](../philosophers/marx.md)
+## [Marx](../philosophers/marx.md)
 
 - « C'est dans la pratique que l'homme doit prouver la vérité, c'est-à-dire la réalité et la puissance, l'en-deçà de sa pensée. » — Thèses sur Feuerbach, II
 - « Ce n'est pas la conscience des hommes qui détermine leur être ; c'est inversement leur être social qui détermine leur conscience. » — Préface à la Critique de l'économie politique, 1859
@@ -280,15 +280,15 @@
 - « Les prolétaires n'ont rien à y perdre que leurs chaînes. Ils ont un monde à y gagner. » — Manifeste du Parti communiste, 1848
 - « Prolétaires de tous les pays, unissez-vous ! » — Manifeste du Parti communiste, 1848
 
-### Marx et Engels
+## Marx et Engels
 
 - « L'histoire de toute société jusqu'à nos jours est l'histoire de luttes de classes. » — Manifeste du Parti communiste
 
-### [Max More](../philosophers/max-more.md)
+## [Max More](../philosophers/max-more.md)
 
 - « Nous ne tolérerons plus la tyrannie du vieillissement et de la mort. » — « Lettre à Dame Nature » (1999)
 
-### [Michel de Montaigne](../philosophers/montaigne.md)
+## [Michel de Montaigne](../philosophers/montaigne.md)
 
 - « C'est la foi seule qui embrasse vivement et certainement les hauts mystères de notre religion. » — Essais, II, 12, « Apologie de Raimond Sebond »
 - « Chacun appelle barbarie ce qui n'est pas de son usage. » — Essais, I, 31, « Des cannibales »
@@ -301,7 +301,7 @@
 - « Parce que c'était lui, parce que c'était moi. » — Essais, I, 28 (« De l'amitié »)
 - « Que sais-je ? » — Essais, II, 12, « Apologie de Raimond Sebond »
 
-### [Mill](../philosophers/mill.md)
+## [Mill](../philosophers/mill.md)
 
 - « Chacun doit compter pour un, et nul pour plus d'un. » — L'Utilitarisme, chap. V
 - « Il vaut mieux être un être humain insatisfait qu'un porc satisfait ; il vaut mieux être Socrate insatisfait qu'un imbécile satisfait. » — L'Utilitarisme, ch. 2
@@ -310,24 +310,24 @@
 - « Les actions sont bonnes dans la mesure où elles tendent à promouvoir le bonheur, et mauvaises dans la mesure où elles tendent à produire le contraire du bonheur. » — L'Utilitarisme, ch. 2
 - « Réduire au silence une opinion, c'est voler l'humanité ; ceux qui dissentent plus encore que ceux qui la partagent. » — De la liberté, ch. 2
 
-### [Murdoch](../philosophers/iris-murdoch.md)
+## [Murdoch](../philosophers/iris-murdoch.md)
 
 - « Je ne puis choisir qu'à l'intérieur du monde que je peux voir, au sens moral de « voir », qui implique qu'une vision claire est le fruit de l'imagination morale et de l'effort moral. » — La Souveraineté du bien, « L'idée de perfection »
 - « L'amour est la prise de conscience extrêmement difficile que quelque chose d'autre que soi est réel. » — « The Sublime and the Good », Chicago Review, vol. 13, n° 3 (1959), p. 51
 - « L'art et la morale sont, sous certaines réserves que je mentionnerai dans un instant, une seule et même chose. Leur essence est la même. L'essence de l'un comme de l'autre est l'amour. » — « The Sublime and the Good » (1959), repris dans Existentialists and Mystics (1997), p. 215
 
-### [Nāgārjuna](../philosophers/nagarjuna.md)
+## [Nāgārjuna](../philosophers/nagarjuna.md)
 
 - « Il n'y a aucune différence entre le saṃsāra et le nirvāṇa ; il n'y a aucune différence entre le nirvāṇa et le saṃsāra. » — Mūlamadhyamakakārikā, XXV, 19
 - « Jamais et nulle part rien n'existe qui soit né de soi, d'autre, des deux, ou sans cause. » — Mūlamadhyamakakārikā, I, 1
 - « L'enseignement du Dharma par les bouddhas repose sur deux vérités : la vérité d'enveloppement mondain et la vérité au sens ultime. Sans s'appuyer sur le conventionnel, l'ultime n'est pas enseigné ; sans atteindre l'ultime, le nirvāṇa n'est pas obtenu. » — Mūlamadhyamakakārikā, XXIV, 8-10
 - « Que la nature propre puisse être produite par des causes et des conditions, cela n'a pas de sens : produite par des causes et des conditions, la nature propre serait fabriquée. » — Mūlamadhyamakakārikā, XV, 1-2
 
-### [Nagel](../philosophers/nagel.md)
+## [Nagel](../philosophers/nagel.md)
 
 - « Je veux savoir ce que cela fait, pour une chauve-souris, d'être une chauve-souris. » — « Quel effet cela fait-il d'être une chauve-souris ? », The Philosophical Review, vol. 83, n° 4 (1974), p. 439
 
-### [Nietzsche](../philosophers/nietzsche.md)
+## [Nietzsche](../philosophers/nietzsche.md)
 
 - « Ce n'est qu'en tant que phénomène esthétique que l'existence et le monde apparaissent comme justifiés à jamais. » — La Naissance de la tragédie, §5
 - « Ce qui ne me fait pas mourir me rend plus fort. » — Crépuscule des idoles, « Maximes et flèches », §8
@@ -341,11 +341,11 @@
 - « Ma formule pour la grandeur de l'homme est amor fati : ne rien vouloir d'autre que ce qui est, ni en avant, ni en arrière, ni dans toute l'éternité. » — Ecce Homo, « Pourquoi je suis si avisé », §10
 - « Nous avons l'art pour ne pas périr de la vérité. » — Fragments posthumes, printemps 1888, 16 [40]
 
-### [Novalis](../philosophers/novalis.md)
+## [Novalis](../philosophers/novalis.md)
 
 - « Le chemin mystérieux va vers l'intérieur. C'est en nous, ou nulle part, qu'est l'éternité avec ses mondes, le passé et l'avenir. » — Pollen
 
-### [Platon](../philosophers/plato.md)
+## [Platon](../philosophers/plato.md)
 
 - « Cette demeure, c'est la prison ; la lumière du feu qui s'y trouve, c'est le soleil ; et la montée vers le haut, c'est l'ascension de l'âme vers le lieu intelligible. » — République, VII, 517b
 - « Ceux qui s'attachent droitement à la philosophie s'exercent à mourir. » — Phédon, 67e
@@ -356,17 +356,17 @@
 - « Qu'est-ce qui est toujours, sans jamais devenir, et qu'est-ce qui devient toujours, sans être jamais ? » — Timée, 27d
 - « Une beauté qui d'abord existe éternellement, qui n'est sujette ni à naître ni à périr, ni à croître ni à décroître ; qui de plus n'est point belle en telle partie et laide en telle autre. » — Banquet, 211a
 
-### [Plotin](../philosophers/plotinus.md)
+## [Plotin](../philosophers/plotinus.md)
 
 - « Il n'est aucune des choses dont il est le principe ; il est tel pourtant que, sans qu'on en puisse rien affirmer, ni le nom, ni la raison, nous pouvons cependant dire quelque chose à son sujet. » — Ennéades, V, 3, 13-14
 - « Rentre en toi-même et regarde : si tu ne te vois pas encore beau, fais comme le sculpteur d'une statue qui doit devenir belle. » — Ennéades, I, 6, 9
 - « Telle est la vie des dieux et des hommes divins et bienheureux : un détachement de tout ce qui est ici-bas, la fuite du seul vers le Seul. » — Ennéades, VI, 9, 11
 
-### [Pyrrhon](../philosophers/pyrrho.md)
+## [Pyrrhon](../philosophers/pyrrho.md)
 
 - « Les choses ne sont pas plus ceci que cela, ni les deux à la fois, ni ni l'un ni l'autre. » — Aristoclès, cité par Eusèbe, Préparation évangélique, XIV, 18
 
-### [Rousseau](../philosophers/rousseau.md)
+## [Rousseau](../philosophers/rousseau.md)
 
 - « À l'instant qu'un peuple se donne des représentants, il n'est plus libre ; il n'est plus. » — Du contrat social, III, 15
 - « Conscience ! conscience ! instinct divin, immortelle et céleste voix. » — Émile, Profession de foi du vicaire savoyard
@@ -378,7 +378,7 @@
 - « Tout est bien sortant des mains de l'Auteur des choses, tout dégénère entre les mains de l'homme. » — Émile, livre I
 - « Trouver une forme d'association par laquelle chacun, s'unissant à tous, n'obéisse pourtant qu'à lui-même et reste aussi libre qu'auparavant. » — Du contrat social, I, 6
 
-### [Russell](../philosophers/russell.md)
+## [Russell](../philosophers/russell.md)
 
 - « Il n'est pas souhaitable de croire une proposition quand rien ne permet de la supposer vraie. » — Essais sceptiques, « De la valeur du scepticisme »
 - « Je ne vois pas comment réfuter les arguments en faveur de la subjectivité des valeurs éthiques, mais je me trouve incapable de croire que tout ce qu'il y a de mal dans la cruauté gratuite, c'est que je ne l'aime pas. » — « Reply to Criticisms », dans The Philosophy of Bertrand Russell (1944)
@@ -387,16 +387,16 @@
 - « Toute connaissance accessible doit être atteinte par des méthodes scientifiques ; et ce que la science ne peut découvrir, l'humanité ne peut le savoir. » — Science et religion (1935)
 - « Toute connaissance humaine est incertaine, imprécise et partielle. » — La Connaissance humaine : sa portée et ses limites, dernières lignes
 
-### Samyutta Nikāya
+## Samyutta Nikāya
 
 - « Tout ce qui est sujet à l'apparition est sujet à la cessation. » — SN 56.11, Dhammacakkappavattana Sutta
 
-### [Śaṅkara](../philosophers/shankara.md)
+## [Śaṅkara](../philosophers/shankara.md)
 
 - « Il n'est jamais né et jamais ne meurt ; non engendré, permanent, éternel, il n'est pas tué quand le corps est tué. » — Bhagavad Gītā, II, 20, commentée par Śaṅkara
 - « Le brahman est réel, le monde est apparence, et le soi n'est rien d'autre que le brahman. » — formule attribuée à Śaṅkara (Brahmajñānāvalīmālā)
 
-### [Sartre](../philosophers/sartre.md)
+## [Sartre](../philosophers/sartre.md)
 
 - « Il ne peut y avoir de vérité autre, au point de départ, que celle-ci : je pense, donc je suis, c'est là la vérité absolue de la conscience s'atteignant elle-même. » — L'existentialisme est un humanisme
 - « Je ne puis prendre ma liberté pour but que si je prends également celle des autres pour but. » — L'existentialisme est un humanisme
@@ -409,7 +409,7 @@
 - « Quand nous disons que l'homme se choisit, nous entendons que chacun d'entre nous se choisit, mais par là nous voulons dire aussi qu'en se choisissant il choisit tous les hommes. » — L'existentialisme est un humanisme
 - « Quoi qu'il en soit des choses que je veux, il y aura toujours cette possibilité que les choses se produisent autrement que je ne veux : il faut agir sans espoir. » — L'existentialisme est un humanisme
 
-### [Schopenhauer](../philosophers/schopenhauer.md)
+## [Schopenhauer](../philosophers/schopenhauer.md)
 
 - « Ainsi la vie oscille, comme un pendule, de droite à gauche, de la souffrance à l'ennui. » — Le Monde comme volonté et comme représentation, §57
 - « Cette compassion seule est le fondement effectif de toute justice libre et de toute charité véritable. » — Le Fondement de la morale, §16
@@ -426,7 +426,7 @@
 - « Toute inclination amoureuse, si éthérée qu'elle veuille paraître, plonge ses racines dans l'instinct sexuel seul. » — Le Monde comme volonté et comme représentation, t. II, chap. 44
 - « Tu peux faire ce que tu veux ; mais, à tel moment donné de ta vie, tu ne peux vouloir qu'une chose déterminée, et absolument rien d'autre que cette chose. » — Essai sur le libre arbitre, chap. III
 
-### [Sénèque](../philosophers/seneca.md)
+## [Sénèque](../philosophers/seneca.md)
 
 - « Ce n'est pas l'homme qui a peu qui est pauvre, mais celui qui désire davantage. » — Lettres à Lucilius, II
 - « Ce n'est pas que nous ayons peu de temps, c'est que nous en perdons beaucoup. » — De la brièveté de la vie, I
@@ -444,16 +444,16 @@
 - « Un esprit sacré réside en nous, observateur et gardien de nos biens et de nos maux. » — Lettres à Lucilius, XLI
 - « Veux-tu l'appeler destin ? tu ne te tromperas pas. Veux-tu l'appeler providence ? tu parleras juste. Veux-tu l'appeler nature ? tu ne pécheras pas. » — Questions naturelles, II, 45
 
-### [Sextus Empiricus](../philosophers/sextus-empiricus.md)
+## [Sextus Empiricus](../philosophers/sextus-empiricus.md)
 
 - « À tout argument s'oppose un argument égal. » — Esquisses pyrrhoniennes, I, 12
 - « La tranquillité suivit la suspension du jugement comme l'ombre suit le corps. » — Esquisses pyrrhoniennes, I, 29
 
-### [Simondon](../philosophers/simondon.md)
+## [Simondon](../philosophers/simondon.md)
 
 - « La plus forte cause d'aliénation dans le monde contemporain réside dans cette méconnaissance de la machine, qui n'est pas une aliénation causée par la machine, mais par la non-connaissance de sa nature et de son essence. » — Du mode d'existence des objets techniques, introduction
 
-### [Socrate](../philosophers/socrates.md)
+## [Socrate](../philosophers/socrates.md)
 
 - « Ce n'est pas des richesses que naît la vertu, mais c'est de la vertu que viennent aux hommes les richesses et tous les autres biens. » — Platon, Apologie, 30b
 - « Ce que je ne sais pas, je ne pense pas non plus le savoir. » — Platon, Apologie, 21d
@@ -461,7 +461,7 @@
 - « On peut me tuer, me bannir, me priver de mes droits : Anytos et Mélétos le peuvent, mais me nuire, non. » — Platon, Apologie, 30c-d
 - « Une vie sans examen ne vaut pas la peine d'être vécue. » — Platon, Apologie de Socrate, 38a
 
-### [Spinoza](../philosophers/spinoza.md)
+## [Spinoza](../philosophers/spinoza.md)
 
 - « Ce genre de connaissance procède de l'idée adéquate de l'essence formelle de certains attributs de Dieu à la connaissance adéquate de l'essence des choses. » — Éthique, II, prop. 40, scolie 2
 - « J'ai pris grand soin de ne pas tourner en dérision les actions humaines, de ne pas les déplorer, de ne pas les détester, mais de les comprendre. » — Traité politique, I, 4
@@ -473,7 +473,7 @@
 - « Tout ce qui est, est en Dieu, et rien ne peut sans Dieu être ni être conçu. » — Éthique, I, prop. 15
 - « Une pierre reçoit d'une cause extérieure qui la pousse une certaine quantité de mouvement... Concevez maintenant que cette pierre, tandis qu'elle continue de se mouvoir, pense et sache qu'elle fait effort, autant qu'elle peut, pour se mouvoir. Cette pierre, assurément, puisqu'elle n'a conscience que de son effort, croira être tout à fait libre. » — Lettre 58 à Schuller
 
-### [Thomas d'Aquin](../philosophers/aquinas.md)
+## [Thomas d'Aquin](../philosophers/aquinas.md)
 
 - « Il n'y a rien dans l'intellect qui n'ait d'abord été dans les sens. » — Questions disputées sur la vérité, q. 2, a. 3, arg. 19
 - « La béatitude ultime et parfaite ne peut être que dans la vision de l'essence divine. » — Somme théologique, Ia-IIae, q. 3, a. 8
@@ -483,11 +483,11 @@
 - « Pour qu'une guerre soit juste, trois conditions sont requises : l'autorité du prince, une cause juste, une intention droite. » — Somme théologique, II-II, q. 40, a. 1
 - « Tout ce qui est mû est mû par un autre ; il faut donc en venir à un premier moteur qui ne soit mû par rien, et c'est lui que tous appellent Dieu. » — Somme théologique, Ia, q. 2, a. 3 (la première voie)
 
-### [Turing](../philosophers/turing.md)
+## [Turing](../philosophers/turing.md)
 
 - « La question initiale, « les machines peuvent-elles penser ? », me paraît trop dénuée de sens pour mériter qu'on en discute. » — « Computing Machinery and Intelligence », Mind (1950)
 
-### [Wittgenstein](../philosophers/wittgenstein.md)
+## [Wittgenstein](../philosophers/wittgenstein.md)
 
 - « Ce dont on ne peut parler, il faut le taire. » — Tractatus logico-philosophicus, 7 (la dernière proposition)
 - « La philosophie est une lutte contre l'ensorcellement de notre entendement par les moyens de notre langage. » — Wittgenstein, Recherches philosophiques, § 109
@@ -495,7 +495,7 @@
 - « Les questions que nous posons et nos doutes reposent sur ce que certaines propositions sont soustraites au doute, comme les gonds sur lesquels ceux-là tournent. » — De la certitude, §341 (notes posthumes)
 - « Quel est ton but en philosophie ? Montrer à la mouche l'issue hors du piège à mouches. » — Recherches philosophiques, §309
 
-### [Zhuangzi](../philosophers/zhuangzi.md)
+## [Zhuangzi](../philosophers/zhuangzi.md)
 
 - « Comment saurais-je que ce que j'appelle savoir n'est pas de l'ignorance, et que ce que j'appelle ignorance n'est pas du savoir ? » — ch. 2 (Discours sur l'égalité des choses)
 - « Il n'est aucun lieu où le dao ne soit. » — ch. 22

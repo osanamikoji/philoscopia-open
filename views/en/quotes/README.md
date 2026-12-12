@@ -2,11 +2,11 @@
 
 # Quotations
 
-### Analects
+## Analects
 
 - “I am not one who was born with knowledge; I love the ancients and earnestly seek it there.” — Analects, VII.20
 
-### [Aristotle](../philosophers/aristotle.md)
+## [Aristotle](../philosophers/aristotle.md)
 
 - “This alone of all the sciences is free, for it alone exists for its own sake.” — Metaphysics, I.2 (982b)
 - “To say of what is that it is not, or of what is not that it is, is false; while to say of what is that it is, and of what is not that it is not, is true.” — Metaphysics, IV (Gamma).7 (1011b)
@@ -21,7 +21,7 @@
 - “The good of man is an activity of the soul in accordance with virtue, and if there are several virtues, in accordance with the best and most complete.” — Nicomachean Ethics, I.7 (1098a)
 - “All men by nature desire to know.” — Metaphysics, I, 1, 980a
 
-### [Bacon](../philosophers/bacon.md)
+## [Bacon](../philosophers/bacon.md)
 
 - “Human knowledge and human power meet in one, for where the cause is not known the effect cannot be produced.” — Novum Organum, I, §3
 - “The only hope lies in a true induction.” — Novum Organum, I, §14
@@ -29,13 +29,13 @@
 - “Four kinds of idols beset the human mind.” — Novum Organum, I, §39
 - “A little philosophy inclineth man's mind to atheism, but depth in philosophy bringeth men's minds about to religion.” — Essays, "Of Atheism"
 
-### [Beauvoir](../philosophers/beauvoir.md)
+## [Beauvoir](../philosophers/beauvoir.md)
 
 - “There is freedom only as engaged, willing itself by willing the disclosure of being through a world.” — The Ethics of Ambiguity
 - “There is no such thing as a natural death.” — A Very Easy Death
 - “One is not born, but rather becomes, a woman. No biological, psychic, or economic destiny defines the figure that the human female assumes within society.” — The Second Sex, vol. II
 
-### [Bentham](../philosophers/bentham.md)
+## [Bentham](../philosophers/bentham.md)
 
 - “Quantity of pleasure being equal, pushpin is as good as poetry.” — The Rationale of Reward
 - “The interest of the community then is, what? — the sum of the interests of the several members who compose it.” — An Introduction to the Principles of Morals and Legislation, ch. I, §4
@@ -45,33 +45,33 @@
 - “By the principle of utility is meant that principle which approves or disapproves of every action whatsoever, according to the tendency which it appears to have to augment or diminish the happiness of the party whose interest is in question.” — An Introduction to the Principles of Morals and Legislation, ch. I, §2
 - “All punishment in itself is evil. Upon the principle of utility, if it ought at all to be admitted, it ought only to be admitted in as far as it promises to exclude some greater evil.” — An Introduction to the Principles of Morals and Legislation, ch. XIII, §2
 
-### [Camus](../philosophers/camus.md)
+## [Camus](../philosophers/camus.md)
 
 - “One must imagine Sisyphus happy.” — The Myth of Sisyphus (1942)
 - “What matters is to die unreconciled and not of one's own free will.” — The Myth of Sisyphus, 'Absurd Freedom'
 - “I rebel—therefore we exist.” — The Rebel (1951)
 - “I do not know whether this world has a meaning that transcends it. But I know that I do not know that meaning and that it is impossible for me just now to know it.” — The Myth of Sisyphus
 
-### Chāndogya Upaniṣad
+## Chāndogya Upaniṣad
 
 - “Thou art that.” — Chāndogya Upaniṣad, VI, 8, 7 (tat tvam asi)
 
-### [Charles Sanders Peirce](../philosophers/peirce.md)
+## [Charles Sanders Peirce](../philosophers/peirce.md)
 
 - “Consider what effects, that might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object.” — How to Make Our Ideas Clear (1878)
 - “The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth, and the object represented in this opinion is the real.” — How to Make Our Ideas Clear (1878)
 - “The word or sign which man uses is the man himself.” — Some Consequences of Four Incapacities (1868)
 - “Reasoning should not form a chain which is no stronger than its weakest link, but a cable whose fibers may be ever so slender, provided they are sufficiently numerous and intimately connected.” — Some Consequences of Four Incapacities (1868)
 
-### Cleanthes
+## Cleanthes
 
 - “Lead me, Zeus, and you too, Destiny, wherever you have appointed me: I shall follow unflinching. And should I refuse, turned coward, I shall follow none the less.” — Cleanthes, quoted in Seneca, Letters to Lucilius, 107
 
-### [Condorcet](../philosophers/condorcet.md)
+## [Condorcet](../philosophers/condorcet.md)
 
 - “The perfectibility of man is truly indefinite; and the progress of this perfectibility has no other limit than the duration of the globe on which nature has placed us.” — Sketch for a Historical Picture of the Progress of the Human Mind (1795)
 
-### [Confucius](../philosophers/confucius.md)
+## [Confucius](../philosophers/confucius.md)
 
 - “At seventy, I could follow my heart's desire without overstepping the line.” — Analects, II.4
 - “Learning without thought is labour lost; thought without learning is perilous.” — Analects, II, 15
@@ -89,11 +89,11 @@
 - “If names are not correct, language is not in accord with the truth of things; then affairs cannot succeed.” — Analects, XIII, 3
 - “A man without humaneness, what has he to do with the rites? A man without humaneness, what has he to do with music?” — Analects, III, 3
 
-### [Dennett](../philosophers/dennett.md)
+## [Dennett](../philosophers/dennett.md)
 
 - “Human consciousness is just about the last surviving mystery.” — Consciousness Explained (1991), ch. 1, opening sentence
 
-### [Descartes](../philosophers/descartes.md)
+## [Descartes](../philosophers/descartes.md)
 
 - “Instead of that speculative philosophy taught in the schools, we may find a practical one […] and thus render ourselves, as it were, masters and possessors of nature.” — Discourse on Method, VI
 - “I always had an intense desire to learn to distinguish the true from the false, in order to see clearly into my own actions and to walk with confidence in this life.” — Discourse on the Method, I
@@ -101,14 +101,14 @@
 - “Generosity, which is as it were the key to all the other virtues.” — The Passions of the Soul, art. 161
 - “To strive always to master myself rather than fortune, and to change my desires rather than the order of the world.” — Discourse on Method, III
 
-### [Diogenes of Sinope](../philosophers/diogenes.md)
+## [Diogenes of Sinope](../philosophers/diogenes.md)
 
 - “He lit a lamp in broad daylight and said: "I am looking for a man."” — Diogenes Laertius, Lives, VI, 41
 - “When someone argued that there is no such thing as motion, he got up and walked about.” — Diogenes Laertius, Lives, VI, 39
 - “"Ask of me any boon you like." "Stand out of my sunlight."” — Diogenes Laertius, Lives, VI, 38
 - “When asked where he came from, he said: "I am a citizen of the world."” — Diogenes Laertius, Lives, VI, 63
 
-### [Epictetus](../philosophers/epictetus.md)
+## [Epictetus](../philosophers/epictetus.md)
 
 - “Men are disturbed not by things, but by the opinions about things.” — Enchiridion, §5
 - “It is difficulties that show what men are.” — Discourses, I.24
@@ -117,7 +117,7 @@
 - “On no occasion call yourself a philosopher: be one.” — Enchiridion, §46
 - “Of things, some are in our power, and others are not.” — Enchiridion, §1
 
-### [Epicurus](../philosophers/epicurus.md)
+## [Epicurus](../philosophers/epicurus.md)
 
 - “Of all the things that wisdom provides for the happiness of a whole life, by far the greatest is the possession of friendship.” — Principal Doctrines, XXVII
 - “The blessed and incorruptible being neither has trouble itself nor causes trouble to another; hence it is moved neither by anger nor by favour.” — Principal Doctrines, I
@@ -130,11 +130,11 @@
 - “Empty is the word of the philosopher that heals no human suffering.” — fr. 221 Usener (Porphyry, Letter to Marcella, 31)
 - “Live unnoticed.” — Fragment 551 Usener (lathe biosas)
 
-### [George Berkeley](../philosophers/berkeley.md)
+## [George Berkeley](../philosophers/berkeley.md)
 
 - “Their being is to be perceived; nor is it possible they should have any existence out of the minds which perceive them.” — Principles of Human Knowledge, §3
 
-### [Hegel](../philosophers/hegel.md)
+## [Hegel](../philosophers/hegel.md)
 
 - “The beautiful is the sensuous shining of the Idea.” — Lectures on Aesthetics, Introduction
 - “World history is the progress in the consciousness of freedom.” — Lectures on the Philosophy of History, Introduction
@@ -144,17 +144,17 @@
 - “I that is We, and We that is I.” — Phenomenology of Spirit, ch. IV (self-consciousness)
 - “Everything turns on grasping and expressing the true not only as substance, but equally as subject.” — Phenomenology of Spirit, Preface
 
-### [Heidegger](../philosophers/heidegger.md)
+## [Heidegger](../philosophers/heidegger.md)
 
 - “Man is not the lord of beings. Man is the shepherd of Being.” — Letter on Humanism (1946)
 - “Science does not think.” — What Is Called Thinking?, lectures 1951-1952
 
-### Homer
+## Homer
 
 - “Endure, my heart; you have borne worse before this.” — Odyssey, XX, 18
 - “He saw the cities of many men and knew their minds.” — Odyssey, I, 3
 
-### [Hume](../philosophers/hume.md)
+## [Hume](../philosophers/hume.md)
 
 - “After a repetition of similar instances, the mind is carried by habit, upon the appearance of one event, to expect its usual attendant... This connexion, therefore, which we feel in the mind, is the impression from which we form the idea of power or necessary connexion.” — Enquiry Concerning Human Understanding, sect. VII
 - “Beauty is no quality in things themselves: it exists merely in the mind which contemplates them; and each mind perceives a different beauty.” — Essays, "Of the Standard of Taste"
@@ -164,24 +164,24 @@
 - “All our ideas are nothing but copies of our impressions, or, in other words, it is impossible for us to think of anything which we have not antecedently felt.” — Enquiry Concerning Human Understanding, sect. II
 - “A wise man, therefore, proportions his belief to the evidence.” — Enquiry Concerning Human Understanding, sect. X
 
-### [Husserl](../philosophers/husserl.md)
+## [Husserl](../philosophers/husserl.md)
 
 - “The garment of ideas of the mathematical sciences makes us take for true being what is only a method.” — The Crisis of the European Sciences, §9
 - “We want to go back to the things themselves.” — Logical Investigations, II
 
-### James
+## James
 
 - “The true, to put it very briefly, is only the expedient in the way of our thinking.” — Pragmatism, lecture VI
 
-### [Jonas](../philosophers/jonas.md)
+## [Jonas](../philosophers/jonas.md)
 
 - “Act so that the effects of your action are compatible with the permanence of genuine human life on Earth.” — The Imperative of Responsibility, ch. I
 
-### Kalama Sutta
+## Kalama Sutta
 
 - “Do not go by hearsay or tradition, but when you know for yourselves: this is wholesome, then take it up.” — Kalama Sutta
 
-### [Kant](../philosophers/kant.md)
+## [Kant](../philosophers/kant.md)
 
 - “Act only according to that maxim whereby you can at the same time will that it should become a universal law.” — Groundwork of the Metaphysics of Morals, section II
 - “Thoughts without content are empty, intuitions without concepts are blind.” — Critique of Pure Reason, A51/B75
@@ -193,7 +193,7 @@
 - “Argue as much as you will and about what you will, but obey!” — An Answer to the Question: What Is Enlightenment?
 - “Sapere aude! Have courage to use your own understanding: this is the motto of the Enlightenment.” — An Answer to the Question: What Is Enlightenment?
 
-### [Laozi](../philosophers/laozi.md)
+## [Laozi](../philosophers/laozi.md)
 
 - “Governing a great state is like frying a small fish.” — Dao De Jing, ch. 60
 - “The human models himself on the earth, the earth on heaven, heaven on the Dao, and the Dao on itself.” — Dao De Jing, ch. 25
@@ -203,7 +203,7 @@
 - “The more laws and edicts there are, the more thieves and robbers multiply.” — Dao De Jing, ch. 57
 - “Nothing in the world is softer and weaker than water; yet for attacking what is hard and strong nothing surpasses it.” — Dao De Jing, ch. 78
 
-### [Leibniz](../philosophers/leibniz.md)
+## [Leibniz](../philosophers/leibniz.md)
 
 - “In every true affirmative proposition the predicate is contained in the subject: praedicatum inest subjecto.” — Discourse on Metaphysics, §8; Generales inquisitiones
 - “It follows from the supreme perfection of God that in producing the universe he chose the best possible plan.” — Monadology, §55; Theodicy
@@ -213,7 +213,7 @@
 - “Nothing is in the intellect that was not first in the senses, except the intellect itself.” — New Essays on Human Understanding, II, 1
 - “Supposing there were a machine whose structure made it think... on visiting it one would find only parts pushing one another, and never anything to explain a perception.” — Monadology, §17
 
-### [Locke](../philosophers/locke.md)
+## [Locke](../philosophers/locke.md)
 
 - “Of all the men we meet with, nine parts of ten are what they are, good or evil, useful or not, by their education.” — Some Thoughts Concerning Education, §1
 - “Being all equal and independent, no one ought to harm another in his life, health, liberty, or possessions.” — Second Treatise of Government, §6
@@ -222,7 +222,7 @@
 - “The labour of his body and the work of his hands, we may say, are properly his. Whatsoever then he removes out of the state that nature hath provided ... he hath mixed his labour with, and thereby makes it his property.” — Two Treatises of Government, II, ch. 5, §27
 - “Let us suppose the mind to be, as we say, white paper, void of all characters, without any ideas: how comes it to be furnished? ... To this I answer, in one word, from experience.” — Essay Concerning Human Understanding, II, ch. 1, §2
 
-### [Lucretius](../philosophers/lucretius.md)
+## [Lucretius](../philosophers/lucretius.md)
 
 - “Whence comes this will wrested from the fates, by which we move wherever pleasure leads each on? The swerve breaks the decrees of fate.” — On the Nature of Things, II, 251-260
 - “Death, then, is nothing to us and touches us not at all, since the nature of the mind is held to be mortal.” — On the Nature of Things, III, 830-831
@@ -231,14 +231,14 @@
 - “Nothing is ever created out of nothing by divine power.” — On the Nature of Things, I, 150
 - “So much wrong could religion prompt.” — On the Nature of Things, I, 101
 
-### [Machiavelli](../philosophers/machiavelli.md)
+## [Machiavelli](../philosophers/machiavelli.md)
 
 - “Everyone sees what you appear to be, but few perceive what you are.” — The Prince, ch. XVIII
 - “One must therefore be a fox to recognize snares, and a lion to frighten off the wolves.” — The Prince, ch. XVIII
 - “It has seemed to me more fitting to go directly to the effectual truth of the thing than to the imagination of it. Many have imagined republics and principalities that have never been seen or known to exist in truth.” — The Prince, ch. XV
 - “I judge it may be true that fortune is the arbiter of half our actions, but that she still leaves the other half, or nearly so, for us to govern.” — The Prince, ch. XXV
 
-### [Marcus Aurelius](../philosophers/marcus-aurelius.md)
+## [Marcus Aurelius](../philosophers/marcus-aurelius.md)
 
 - “What I am is only a little flesh, a little breath, and the ruling part.” — Meditations, II, 2
 - “What stands in the way of action advances action. What blocks the road becomes the road.” — Meditations, V, 20
@@ -251,7 +251,7 @@
 - “Pass out of life as a ripe olive falls, blessing the nature that produced it and giving thanks to the tree on which it grew.” — Meditations, IV, 48
 - “All that is in tune with you, O Universe, is in tune with me: nothing that comes in season for you is too early or too late for me.” — Meditations, IV, 23
 
-### [Marx](../philosophers/marx.md)
+## [Marx](../philosophers/marx.md)
 
 - “In practice man must prove the truth, that is, the reality and power, the this-sidedness of his thinking.” — Theses on Feuerbach, II
 - “It is not the consciousness of men that determines their being, but, on the contrary, their social being that determines their consciousness.” — Preface to the Critique of Political Economy, 1859
@@ -271,15 +271,15 @@
 - “The proletarians have nothing to lose but their chains. They have a world to win.” — Manifesto of the Communist Party, 1848
 - “Working Men of All Countries, Unite!” — Manifesto of the Communist Party, 1848
 
-### Marx and Engels
+## Marx and Engels
 
 - “The history of all hitherto existing society is the history of class struggles.” — The Communist Manifesto
 
-### [Max More](../philosophers/max-more.md)
+## [Max More](../philosophers/max-more.md)
 
 - “We will no longer tolerate the tyranny of aging and death.” — 'A Letter to Mother Nature' (1999)
 
-### [Michel de Montaigne](../philosophers/montaigne.md)
+## [Michel de Montaigne](../philosophers/montaigne.md)
 
 - “It is faith alone that vividly and certainly embraces the high mysteries of our religion.” — Essays, II, 12, "Apology for Raymond Sebond"
 - “Each man calls barbarism whatever is not his own practice.” — Essays, I, 31, "Of Cannibals"
@@ -292,7 +292,7 @@
 - “Because it was he, because it was I.” — Essays, I, 28 ("On friendship")
 - “What do I know?” — Essays, II, 12, "Apology for Raymond Sebond"
 
-### [Mill](../philosophers/mill.md)
+## [Mill](../philosophers/mill.md)
 
 - “Everybody to count for one, nobody for more than one.” — Utilitarianism, ch. V
 - “It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.” — Utilitarianism, ch. 2
@@ -301,24 +301,24 @@
 - “Actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness.” — Utilitarianism, ch. 2
 - “To silence the expression of an opinion is to rob the human race; those who dissent from it still more than those who hold it.” — On Liberty, ch. 2
 
-### [Murdoch](../philosophers/iris-murdoch.md)
+## [Murdoch](../philosophers/iris-murdoch.md)
 
 - “I can only choose within the world I can see, in the moral sense of 'see' which implies that clear vision is a result of moral imagination and moral effort.” — The Sovereignty of Good, "The Idea of Perfection"
 - “Love is the extremely difficult realisation that something other than oneself is real.” — "The Sublime and the Good", Chicago Review, vol. 13, no. 3 (1959), p. 51
 - “Art and morals are, with certain provisos which I shall mention in a moment, one. Their essence is the same. The essence of both of them is love.” — "The Sublime and the Good" (1959), reprinted in Existentialists and Mystics (1997), p. 215
 
-### [Nāgārjuna](../philosophers/nagarjuna.md)
+## [Nāgārjuna](../philosophers/nagarjuna.md)
 
 - “There is no difference at all between saṃsāra and nirvāṇa; there is no difference at all between nirvāṇa and saṃsāra.” — Mūlamadhyamakakārikā, XXV, 19
 - “Never and nowhere does anything exist that is arisen from itself, from another, from both, or without a cause.” — Mūlamadhyamakakārikā, I, 1
 - “The Dharma taught by the buddhas rests on two truths: the conventional, worldly truth and the truth in the ultimate sense. Without relying on the conventional, the ultimate is not taught; without reaching the ultimate, nirvāṇa is not attained.” — Mūlamadhyamakakārikā, XXIV, 8-10
 - “It is not tenable that inherent existence should arise from causes and conditions: an inherent existence arisen from causes and conditions would be something fabricated.” — Mūlamadhyamakakārikā, XV, 1-2
 
-### [Nagel](../philosophers/nagel.md)
+## [Nagel](../philosophers/nagel.md)
 
 - “I want to know what it is like for a bat to be a bat.” — "What Is It Like to Be a Bat?", The Philosophical Review, vol. 83, no. 4 (1974), p. 439
 
-### [Nietzsche](../philosophers/nietzsche.md)
+## [Nietzsche](../philosophers/nietzsche.md)
 
 - “It is only as an aesthetic phenomenon that existence and the world are eternally justified.” — The Birth of Tragedy, §5
 - “What does not kill me makes me stronger.” — Twilight of the Idols, "Maxims and Arrows", §8
@@ -332,11 +332,11 @@
 - “My formula for greatness in a human being is amor fati: that one wants nothing to be different, not forward, not backward, not in all eternity.” — Ecce Homo, "Why I Am So Clever", §10
 - “We have art so that we do not perish of the truth.” — Posthumous fragments, spring 1888, 16 [40]
 
-### [Novalis](../philosophers/novalis.md)
+## [Novalis](../philosophers/novalis.md)
 
 - “The mysterious path leads inward. In us, or nowhere, is eternity with its worlds, the past and the future.” — Pollen
 
-### [Plato](../philosophers/plato.md)
+## [Plato](../philosophers/plato.md)
 
 - “This dwelling is the prison; the light of the fire in it is the sun; and the upward journey is the ascent of the soul into the intelligible region.” — Republic, VII, 517b
 - “Those who practise philosophy in the right way are in training for dying.” — Phaedo, 67e
@@ -347,17 +347,17 @@
 - “What is that which always is and has no becoming, and what is that which is always becoming and never is?” — Timaeus, 27d
 - “A beauty that always is, neither coming to be nor passing away, neither increasing nor diminishing; nor again beautiful in one part and ugly in another.” — Symposium, 211a
 
-### [Plotinus](../philosophers/plotinus.md)
+## [Plotinus](../philosophers/plotinus.md)
 
 - “It is none of the things of which it is the source; such is its nature that, though nothing can be affirmed of it, not name, not reason, we can yet say something concerning it.” — Enneads, V, 3, 13-14
 - “Withdraw into yourself and look: and if you do not find yourself beautiful yet, act as does the sculptor of a statue that is to be made beautiful.” — Enneads, I, 6, 9
 - “This is the life of gods and of godlike and blessed men: a deliverance from all things here below, the flight of the alone to the Alone.” — Enneads, VI, 9, 11
 
-### [Pyrrho](../philosophers/pyrrho.md)
+## [Pyrrho](../philosophers/pyrrho.md)
 
 - “Things are no more this than that, nor both at once, nor neither.” — Aristocles, cited by Eusebius, Preparation for the Gospel, XIV, 18
 
-### [Rousseau](../philosophers/rousseau.md)
+## [Rousseau](../philosophers/rousseau.md)
 
 - “The instant a people gives itself representatives, it is no longer free; it no longer exists.” — The Social Contract, III, 15
 - “Conscience! conscience! divine instinct, immortal and heavenly voice.” — Emile, Profession of Faith of the Savoyard Vicar
@@ -369,7 +369,7 @@
 - “Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man.” — Emile, book I
 - “To find a form of association by which each, uniting with all, still obeys only himself and remains as free as before.” — The Social Contract, I, 6
 
-### [Russell](../philosophers/russell.md)
+## [Russell](../philosophers/russell.md)
 
 - “It is undesirable to believe a proposition when there is no ground whatever for supposing it true.” — Sceptical Essays, "On the Value of Scepticism"
 - “I cannot see how to refute the arguments for the subjectivity of ethical values, but I find myself incapable of believing that all that is wrong with wanton cruelty is that I don't like it.” — "Reply to Criticisms", in The Philosophy of Bertrand Russell (1944)
@@ -378,16 +378,16 @@
 - “Whatever knowledge is attainable, must be attained by scientific methods; and what science cannot discover, mankind cannot know.” — Religion and Science (1935)
 - “All human knowledge is uncertain, inexact, and partial.” — Human Knowledge: Its Scope and Limits, closing lines
 
-### Samyutta Nikāya
+## Samyutta Nikāya
 
 - “Whatever is subject to arising is subject to ceasing.” — SN 56.11, Dhammacakkappavattana Sutta
 
-### [Śaṅkara](../philosophers/shankara.md)
+## [Śaṅkara](../philosophers/shankara.md)
 
 - “It is never born and never dies; unborn, abiding, eternal, it is not slain when the body is slain.” — Bhagavad Gītā, II.20, as commented by Śaṅkara
 - “Brahman is real, the world is appearance, and the self is nothing other than brahman.” — verse attributed to Śaṅkara (Brahmajñānāvalīmālā)
 
-### [Sartre](../philosophers/sartre.md)
+## [Sartre](../philosophers/sartre.md)
 
 - “There can be no truth other, at the starting point, than this: I think, therefore I am; that is the absolute truth of consciousness attaining itself.” — Existentialism Is a Humanism
 - “I cannot take my freedom as an end unless I take that of others equally as an end.” — Existentialism Is a Humanism
@@ -400,7 +400,7 @@
 - “When we say that man chooses himself, we mean that each of us chooses himself, but by that we also mean that in choosing himself he chooses all men.” — Existentialism Is a Humanism
 - “Whatever the things I want, there will always be this possibility that things come about otherwise than I want: one must act without hope.” — Existentialism Is a Humanism
 
-### [Schopenhauer](../philosophers/schopenhauer.md)
+## [Schopenhauer](../philosophers/schopenhauer.md)
 
 - “So life swings like a pendulum, back and forth, between pain and boredom.” — The World as Will and Representation, §57
 - “This compassion alone is the actual basis of all free justice and all genuine loving-kindness.” — On the Basis of Morality, §16
@@ -417,7 +417,7 @@
 - “Every amorous attachment, however ethereal it may pretend to be, has its roots in the sexual instinct alone.” — The World as Will and Representation, vol. II, ch. 44
 - “You can do what you will; but at any given moment of your life you can will only one determinate thing, and absolutely nothing other than that one thing.” — On the Freedom of the Will, ch. III
 
-### [Seneca](../philosophers/seneca.md)
+## [Seneca](../philosophers/seneca.md)
 
 - “It is not the man who has little, but the one who craves more, that is poor.” — Letters to Lucilius, II
 - “It is not that we have a short time to live, but that we waste much of it.” — On the Shortness of Life, I
@@ -435,16 +435,16 @@
 - “A sacred spirit dwells within us, the observer and guardian of our good and our evil.” — Letters to Lucilius, XLI
 - “Would you call it fate? You will not be wrong. Would you call it providence? You will speak rightly. Would you call it nature? You will not sin.” — Natural Questions, II, 45
 
-### [Sextus Empiricus](../philosophers/sextus-empiricus.md)
+## [Sextus Empiricus](../philosophers/sextus-empiricus.md)
 
 - “To every argument an equal argument is opposed.” — Outlines of Pyrrhonism, I, 12
 - “Tranquillity followed the suspension of judgment as a shadow follows its body.” — Outlines of Pyrrhonism, I, 29
 
-### [Simondon](../philosophers/simondon.md)
+## [Simondon](../philosophers/simondon.md)
 
 - “The strongest cause of alienation in the contemporary world resides in this misunderstanding of the machine, which is not an alienation caused by the machine, but by the non-knowledge of its nature and its essence.” — On the Mode of Existence of Technical Objects, introduction
 
-### [Socrates](../philosophers/socrates.md)
+## [Socrates](../philosophers/socrates.md)
 
 - “It is not from wealth that virtue arises, but from virtue that wealth and every other good come to men.” — Plato, Apology, 30b
 - “What I do not know, I do not think I know either.” — Plato, Apology, 21d
@@ -452,7 +452,7 @@
 - “They may kill me, banish me, strip me of my rights: Anytus and Meletus can do that, but harm me they cannot.” — Plato, Apology, 30c-d
 - “The unexamined life is not worth living.” — Plato, Apology, 38a
 
-### [Spinoza](../philosophers/spinoza.md)
+## [Spinoza](../philosophers/spinoza.md)
 
 - “This kind of knowledge proceeds from an adequate idea of the formal essence of certain attributes of God to the adequate knowledge of the essence of things.” — Ethics, II, prop. 40, scholium 2
 - “I have taken great care not to deride human actions, nor to bewail them, nor to detest them, but to understand them.” — Political Treatise, I, 4
@@ -464,7 +464,7 @@
 - “Whatever is, is in God, and nothing can be or be conceived without God.” — Ethics, I, prop. 15
 - “A stone receives from an external cause that pushes it a certain quantity of motion... Now conceive that this stone, while it continues to move, thinks and knows that it is striving, as far as it can, to move. This stone, surely, since it is conscious only of its striving, will believe itself entirely free.” — Letter 58 to Schuller
 
-### [The Buddha](../philosophers/buddha.md)
+## [The Buddha](../philosophers/buddha.md)
 
 - “These two extremes, monks, should not be followed by one who has gone forth: the pursuit of sensual pleasure, and the pursuit of self-mortification.” — Dhammacakkappavattana Sutta (Saṃyutta Nikāya 56.11)
 - “As a mother would protect her only child at the risk of her own life, so let one cultivate a boundless heart toward all beings.” — Karaṇīya Mettā Sutta (Sutta Nipāta 1.8)
@@ -473,7 +473,7 @@
 - “All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts.” — Dhammapada, I, 1
 - “This is the noble truth of the origin of suffering: it is this craving which leads to renewed existence.” — Dhammacakkappavattana Sutta (Saṃyutta Nikāya 56.11)
 
-### [Thomas Aquinas](../philosophers/aquinas.md)
+## [Thomas Aquinas](../philosophers/aquinas.md)
 
 - “There is nothing in the intellect that was not first in the senses.” — Disputed Questions on Truth, q. 2, a. 3, arg. 19
 - “Ultimate and perfect beatitude can lie only in the vision of the divine essence.” — Summa Theologiae, Ia-IIae, q. 3, a. 8
@@ -483,11 +483,11 @@
 - “For a war to be just, three things are necessary: the authority of the sovereign, a just cause, and a rightful intention.” — Summa Theologiae, II-II, q. 40, a. 1
 - “Whatever is moved is moved by another; we must therefore arrive at a first mover moved by nothing, and this everyone understands to be God.” — Summa Theologiae, Ia, q. 2, a. 3 (the first way)
 
-### [Turing](../philosophers/turing.md)
+## [Turing](../philosophers/turing.md)
 
 - “The original question, "Can machines think?", I believe to be too meaningless to deserve discussion.” — "Computing Machinery and Intelligence", Mind (1950)
 
-### [Wittgenstein](../philosophers/wittgenstein.md)
+## [Wittgenstein](../philosophers/wittgenstein.md)
 
 - “Whereof one cannot speak, thereof one must be silent.” — Tractatus Logico-Philosophicus, 7 (the last proposition)
 - “Philosophy is a battle against the bewitchment of our intelligence by means of language.” — Wittgenstein, Philosophical Investigations, § 109
@@ -495,7 +495,7 @@
 - “The questions that we raise and our doubts depend on the fact that some propositions are exempt from doubt, are as it were like hinges on which those turn.” — On Certainty, §341 (posthumous notes)
 - “What is your aim in philosophy? — To show the fly the way out of the fly-bottle.” — Philosophical Investigations, §309
 
-### [Zhuangzi](../philosophers/zhuangzi.md)
+## [Zhuangzi](../philosophers/zhuangzi.md)
 
 - “How do I know that what I call knowing is not really ignorance, and what I call ignorance not really knowing?” — ch. 2 (On the Equality of Things)
 - “There is no place where the dao is not.” — ch. 22
